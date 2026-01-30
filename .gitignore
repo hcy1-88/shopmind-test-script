@@ -1,0 +1,7 @@
+.idea
+.vscode
+.cursor
+.claude
+
+product_mapping.json
+recall_test_report_*.json
